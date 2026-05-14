@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Universal Password Generator</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --brand:       #1565C0;
+      --brand-light: #E3F2FD;
+      --accent:      #0D47A1;
+      --text:        #1A1A2E;
+      --muted:       #5C6672;
+      --surface:     #FFFFFF;
+      --bg:          #F4F7FB;
+      --border:      #DDE3EC;
+      --radius:      12px;
+      --shadow:      0 2px 16px rgba(21,101,192,.10);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --brand:       #90CAF9;
+        --brand-light: #1A2744;
+        --accent:      #BBDEFB;
+        --text:        #E8EDF5;
+        --muted:       #9BA8B5;
+        --surface:     #1E2530;
+        --bg:          #141921;
+        --border:      #2C3645;
+        --shadow:      0 2px 16px rgba(0,0,0,.35);
+      }
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 16px;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--brand);
+      color: #fff;
+      padding: 48px 24px 36px;
+      text-align: center;
+    }
+    header .brand { font-size: 13px; letter-spacing: 3px; text-transform: uppercase; opacity: .75; margin-bottom: 8px; }
+    header h1 { font-size: clamp(22px, 5vw, 34px); font-weight: 700; letter-spacing: -.3px; }
+    header .subtitle { margin-top: 8px; font-size: 14px; opacity: .80; }
+    header .badge {
+      display: inline-block; margin-top: 18px;
+      background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.35);
+      border-radius: 20px; padding: 4px 16px; font-size: 12px; letter-spacing: .5px;
+    }
+
+    /* ── Layout ── */
+    .wrapper { max-width: 820px; margin: 0 auto; padding: 40px 20px 80px; }
+
+    /* ── Table of Contents ── */
+    .toc {
+      background: var(--brand-light);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--brand);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      margin-bottom: 40px;
+    }
+    .toc h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 1px; color: var(--brand); margin-bottom: 12px; }
+    .toc ol { padding-left: 20px; }
+    .toc li { margin-bottom: 6px; }
+    .toc a { color: var(--brand); text-decoration: none; font-size: 14px; font-weight: 500; }
+    .toc a:hover { text-decoration: underline; }
+
+    /* ── Sections ── */
+    section { margin-bottom: 44px; }
+    section h2 {
+      font-size: 20px; font-weight: 700;
+      color: var(--brand);
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 10px;
+      margin-bottom: 18px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    section h2 .icon { font-size: 22px; }
+    section p { margin-bottom: 14px; color: var(--text); }
+    section ul, section ol { padding-left: 22px; margin-bottom: 14px; }
+    section li { margin-bottom: 8px; }
+
+    /* ── Highlight box ── */
+    .highlight {
+      background: var(--brand-light);
+      border-left: 4px solid var(--brand);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 16px 20px;
+      margin: 20px 0;
+      font-size: 15px;
+    }
+    .highlight strong { color: var(--brand); }
+
+    /* ── Card ── */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 24px 28px;
+      margin: 20px 0;
+    }
+    .card h3 { font-size: 15px; font-weight: 600; margin-bottom: 10px; color: var(--accent); }
+
+    /* ── Contact ── */
+    .contact-card {
+      background: var(--brand);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      text-align: center;
+    }
+    .contact-card h2 { color: #fff; border-bottom: 2px solid rgba(255,255,255,.25); margin-bottom: 16px; padding-bottom: 10px; font-size: 18px; }
+    .contact-card p { opacity: .90; margin-bottom: 8px; font-size: 15px; }
+    .contact-card a { color: #FFF9C4; font-weight: 600; }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--brand); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+<header>
+  <p class="brand">VMI Technology</p>
+  <h1>Privacy Policy</h1>
+  <p class="subtitle">Universal Password Generator (UPG)</p>
+  <span class="badge">Effective Date: January 1, 2025</span>
+</header>
+
+<!-- ═══════════════════════════ CONTENT ══════════════════════════ -->
+<div class="wrapper">
+
+  <!-- Table of Contents -->
+  <nav class="toc" aria-label="Table of contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#no-collection">Information We Do NOT Collect</a></li>
+      <li><a href="#local-data">Data Stored Locally on Your Device</a></li>
+      <li><a href="#clipboard">Clipboard Usage</a></li>
+      <li><a href="#permissions">App Permissions</a></li>
+      <li><a href="#third-party">Third-Party Services</a></li>
+      <li><a href="#children">Children's Privacy</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#changes">Changes to This Policy</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ol>
+  </nav>
+
+  <!-- 1. Overview -->
+  <section id="overview">
+    <h2><span class="icon">🔍</span> 1. Overview</h2>
+    <p>
+      VMI Technology ("we", "us", or "our") built the <strong>Universal Password Generator</strong>
+      (UPG) application as a free utility for Android. This page informs you of our policies
+      regarding the collection, use, and disclosure of information when you use our application.
+    </p>
+    <div class="highlight">
+      <strong>Our core commitment:</strong> UPG does not collect, transmit, or store any personal
+      data, passwords, or usage information on external servers. The app works entirely offline
+      on your device.
+    </div>
+    <p>
+      By using UPG you agree to this Privacy Policy. This policy is effective as of
+      <strong>January 1, 2025</strong>.
+    </p>
+  </section>
+
+  <!-- 2. No Collection -->
+  <section id="no-collection">
+    <h2><span class="icon">🚫</span> 2. Information We Do NOT Collect</h2>
+    <p>UPG is designed with a strict privacy-first approach. We do <strong>not</strong> collect:</p>
+    <ul>
+      <li>Passwords you generate — they are never saved to persistent storage or transmitted anywhere</li>
+      <li>Personal identification information (name, email, phone number, etc.)</li>
+      <li>Device identifiers (IMEI, Advertising ID, etc.)</li>
+      <li>Location data</li>
+      <li>Usage analytics or crash reports sent to external servers</li>
+      <li>IP addresses or network activity</li>
+      <li>Contacts, photos, files, or any other device content</li>
+    </ul>
+    <div class="highlight">
+      <strong>No internet connection is required or used</strong> to generate passwords.
+      The app functions fully offline at all times.
+    </div>
+  </section>
+
+  <!-- 3. Local Data -->
+  <section id="local-data">
+    <h2><span class="icon">💾</span> 3. Data Stored Locally on Your Device</h2>
+    <p>
+      UPG saves a minimal set of <strong>user preferences</strong> locally on your device
+      using Android's <code>SharedPreferences</code> mechanism. This data never leaves your
+      device and includes only:
+    </p>
+    <div class="card">
+      <h3>Saved Preferences (<code>upg_settings</code>)</h3>
+      <ul>
+        <li><strong>Password length</strong> — the last value you set (default: 12)</li>
+        <li><strong>Character set selections</strong> — which of the four sets (lowercase, uppercase,
+            numbers, special characters) were last enabled</li>
+      </ul>
+    </div>
+    <p>
+      These preferences exist solely to provide a convenient experience so you do not have
+      to reconfigure the app each time you open it. They contain <strong>no sensitive or
+      personally identifiable information</strong>.
+    </p>
+    <p>
+      If you uninstall the application, all locally stored preferences are automatically
+      deleted by Android.
+    </p>
+  </section>
+
+  <!-- 4. Clipboard -->
+  <section id="clipboard">
+    <h2><span class="icon">📋</span> 4. Clipboard Usage</h2>
+    <p>
+      When you tap <strong>"Copy to Clipboard"</strong>, the generated password is placed
+      in your device's system clipboard so you can paste it wherever needed.
+    </p>
+    <ul>
+      <li>UPG reads the clipboard <strong>only to perform the copy action</strong> you initiate; it does not monitor or read existing clipboard contents.</li>
+      <li>The password is <strong>not stored</strong> by the app after copying — it exists only in the system clipboard under Android's control.</li>
+      <li>We recommend clearing your clipboard or using a password manager after pasting a generated password.</li>
+    </ul>
+  </section>
+
+  <!-- 5. Permissions -->
+  <section id="permissions">
+    <h2><span class="icon">🔑</span> 5. App Permissions</h2>
+    <p>UPG requests only the minimum Android permissions necessary:</p>
+    <div class="card">
+      <h3>Declared Permissions</h3>
+      <ul>
+        <li>
+          <strong>INTERNET</strong> — Used exclusively when you tap the <em>"Visit VMI Technology"</em>
+          button, which opens the VMI website in your browser. No other network activity occurs.
+          Password generation is fully offline.
+        </li>
+      </ul>
+    </div>
+    <p>No camera, microphone, contacts, location, storage, or any other sensitive permission is requested.</p>
+  </section>
+
+  <!-- 6. Third-Party -->
+  <section id="third-party">
+    <h2><span class="icon">🔗</span> 6. Third-Party Services</h2>
+    <p>
+      UPG does <strong>not</strong> integrate any third-party SDKs, analytics platforms,
+      advertising networks, or crash-reporting services.
+    </p>
+    <p>
+      The only external link in the application is the <strong>Visit VMI Technology</strong>
+      button, which opens <a href="https://www.vmitechnology.com" target="_blank" rel="noopener noreferrer">www.vmitechnology.com</a>
+      in your default browser. Once you leave the app and visit an external website, that
+      site's own privacy policy applies.
+    </p>
+    <p>
+      The app is distributed via the <strong>Google Play Store</strong>. Google may collect
+      certain information as described in their own
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.
+    </p>
+  </section>
+
+  <!-- 7. Children -->
+  <section id="children">
+    <h2><span class="icon">👶</span> 7. Children's Privacy</h2>
+    <p>
+      UPG does not knowingly collect any personally identifiable information from children
+      under the age of 13. Given that no data is collected from any user, the app is safe
+      for general audiences. If you are a parent or guardian and believe your child has
+      provided us with personal information, please contact us — though we have no mechanism
+      for receiving or storing such data.
+    </p>
+  </section>
+
+  <!-- 8. Security -->
+  <section id="security">
+    <h2><span class="icon">🛡️</span> 8. Security</h2>
+    <p>
+      We take the security of password generation seriously. UPG uses
+      <strong><code>java.security.SecureRandom</code></strong>, a cryptographically strong
+      random number generator, to ensure that every password is unpredictable and resistant
+      to brute-force attacks.
+    </p>
+    <p>
+      Since no passwords or personal data are transmitted to any server, there is no risk
+      of a server-side data breach exposing your generated passwords. Your passwords exist
+      only in the app's memory and — briefly — in your device's clipboard.
+    </p>
+    <div class="highlight">
+      <strong>Best practice reminder:</strong> Store your generated passwords in a reputable
+      password manager rather than writing them down or reusing them across services.
+    </div>
+  </section>
+
+  <!-- 9. Changes -->
+  <section id="changes">
+    <h2><span class="icon">📝</span> 9. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Any changes will be reflected
+      by an updated "Effective Date" at the top of this page and, where appropriate,
+      notified through the Google Play Store listing.
+    </p>
+    <p>
+      We encourage you to review this policy periodically. Continued use of UPG after
+      any changes constitutes your acceptance of the revised policy.
+    </p>
+  </section>
+
+  <!-- 10. Contact -->
+  <section id="contact">
+    <div class="contact-card">
+      <h2>10. Contact Us</h2>
+      <p>If you have any questions or concerns about this Privacy Policy, please contact us:</p>
+      <p><strong>VMI Technology Ltd</strong></p>
+      <p>Website: <a href="https://www.vmitechnology.com" target="_blank" rel="noopener noreferrer">https://www.vmitechnology.com</a></p>
+      <p style="margin-top:16px; font-size:13px; opacity:.75;">
+        This privacy policy was created for the Universal Password Generator Android application.
+      </p>
+    </div>
+  </section>
+
+</div><!-- /wrapper -->
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<footer>
+  <p>© 2025 <a href="https://www.vmitechnology.com" target="_blank" rel="noopener noreferrer">VMI Technology</a> · Universal Password Generator · All rights reserved.</p>
+  <p style="margin-top:6px;">Privacy Policy · Effective Date: January 1, 2025</p>
+</footer>
+
+</body>
+</html>
